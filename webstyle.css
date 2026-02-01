@@ -1,0 +1,22 @@
+body {
+    padding-top: 70px;
+}
+
+.main-color {
+    background-color: #6f4e37;
+}
+
+.navbar {
+    z-index: 9999;
+}
+
+.banner {
+    height: 100vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ),
+    url('banner.jpg.jfif');
+    background-size: cover;
+    background-position: center;
+}
